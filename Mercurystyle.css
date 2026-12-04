@@ -1,0 +1,178 @@
+/* Global Reset & Space Theme */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  color: #e6f1ff;
+  background-color: #050811;
+  overflow-x: hidden;
+}
+
+/* Main Content Card */
+p {
+    max-width: 720px;
+    width: 100%;
+    padding: 32px 36px;
+    background: rgba(20, 27, 45, 0.85);
+    border: 1px solid rgba(148, 175, 224, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    font-size: 1.05rem;
+    letter-spacing: 0.2px;
+}
+
+/* Styled Mercury GIF */
+img {
+    display: block;
+    width: 180px !important;
+    max-width: 100%;
+    height: auto;
+    margin: 24px auto;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 190, 110, 0.45);
+    box-shadow: 0 0 24px rgba(255, 165, 75, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 32px rgba(255, 180, 90, 0.45);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    p {
+        padding: 22px 20px;
+        font-size: 0.98rem;
+        border-radius: 12px;
+    }
+
+    img {
+        width: 140px !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* Space Navbar */
+.navbar {
+  width: 100%;
+  max-width: 960px;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  background-color: rgba(12, 16, 30, 0.92);
+  border: 1px solid rgba(125, 211, 252, 0.25);
+  border-radius: 999px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.65),
+    0 0 24px rgba(56, 189, 248, 0.12);
+}
+
+/* Brand / Logo */
+.navbar .logo {
+  color: #f8fafc;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.2), rgba(249, 115, 22, 0.2));
+  border: 1px solid rgba(186, 230, 253, 0.3);
+  transition: color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.navbar .logo:hover {
+  color: #7dd3fc;
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.45);
+  transform: translateY(-1px);
+}
+
+/* Planet Links List */
+.navbar .nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.navbar .nav-links li {
+  margin: 0;
+}
+
+.navbar .nav-links a {
+  display: inline-block;
+  padding: 7px 14px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a:focus-visible {
+  color: #ffffff;
+  background-color: rgba(56, 189, 248, 0.16);
+  border-color: rgba(125, 211, 252, 0.45);
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.25);
+  outline: none;
+}
+
+/* Mobile Layout */
+@media (max-width: 640px) {
+  .navbar {
+    border-radius: 20px;
+    padding: 14px 16px;
+    justify-content: center;
+  }
+
+  .navbar .nav-links {
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .navbar .nav-links a {
+    padding: 6px 11px;
+    font-size: 13px;
+  }
+}
